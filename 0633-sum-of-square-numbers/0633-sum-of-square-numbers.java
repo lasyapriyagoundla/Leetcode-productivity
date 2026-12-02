@@ -7,9 +7,8 @@ class Solution {
         }
         while(l<=r)
         {
-           long a=l;
-           long b=r;
-           long s=a*a+b*b;
+           
+           long s=l*l+r*r;
            if(s==c)
            {
             return true;
