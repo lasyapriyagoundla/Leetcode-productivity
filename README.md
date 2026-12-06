@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2104-sum-of-subarray-ranges](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2104-sum-of-subarray-ranges) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2799-count-complete-subarrays-in-an-array) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Hash Table
 |  |
 | ------- |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0876-middle-of-the-linked-list](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0977-squares-of-a-sorted-array) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2563-count-the-number-of-fair-pairs) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3794-reverse-string-prefix](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/3794-reverse-string-prefix) |
 ## Binary Search
 |  |
@@ -149,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1004-max-consecutive-ones-iii) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2563-count-the-number-of-fair-pairs) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## String
 |  |
 | ------- |
@@ -174,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0611-valid-triangle-number](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0611-valid-triangle-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0977-squares-of-a-sorted-array) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2563-count-the-number-of-fair-pairs) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Prefix Sum
 |  |
 | ------- |
