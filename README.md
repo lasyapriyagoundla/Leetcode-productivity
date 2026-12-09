@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0056-merge-intervals) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0088-merge-sorted-array) |
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0042-trapping-rain-water) |
 | [0062-unique-paths](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0063-unique-paths-ii) |
 ## Combinatorics
@@ -241,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0042-trapping-rain-water) |
 | [0225-implement-stack-using-queues](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0225-implement-stack-using-queues) |
 | [2104-sum-of-subarray-ranges](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
@@ -250,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0042-trapping-rain-water) |
 | [2104-sum-of-subarray-ranges](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2104-sum-of-subarray-ranges) |
 ## Sliding Window
 |  |
