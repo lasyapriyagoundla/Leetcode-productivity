@@ -1,24 +1,25 @@
 class Solution {
     public int trap(int[] height) {
-     int l=0,r=height.length-1;
-     int leftm=height[l];
-     int rightmx=height[r];
-     int w=0;
-     while(l<r)
-     {
-        if(leftm<rightmx)
+     
+       int n=height.length;
+       int p[]=new int[n];
+       int s[]=new int[n];
+       p[0]=height[0];
+        for(int i=1;i<n;i++)
         {
-            l++;
-            leftm=Math.max(leftm,height[l]);
-            w=w+leftm-height[l];
+            p[i]=Math.max(p[i-1],height[i]);
         }
-        else
+       s[n-1]=height[n-1];
+        for(int i=n-2;i>=0;i--)
         {
-            r--;
-           rightmx=Math.max(rightmx,height[r]);
-            w=w+rightmx-height[r];
+            s[i]=Math.max(s[i+1],height[i]);
         }
-     }
+        int w=0;
+      for(int i=0;i<n;i++)
+      {
+        w=w+Math.min(s[i],p[i])-height[i];
+      }
+     
     return w;
 
     }
