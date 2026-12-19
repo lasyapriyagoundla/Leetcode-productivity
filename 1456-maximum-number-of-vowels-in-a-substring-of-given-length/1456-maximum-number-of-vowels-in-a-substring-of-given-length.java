@@ -10,30 +10,28 @@ class Solution {
     public int maxVowels(String s, int k) {
        int n=s.length();
        int c=0,l=0;
-       int max=Integer.MIN_VALUE;
-       //HashMap<Character,Integer> mp=new HashMap<>();
-       for(int r=0;r<n;r++)
+    
+       char[] ch=s.toCharArray();
+       for(int i=0;i<k;i++)
        {
-        //char ch[]=s.toCharArray();
-        if(isVowel(s.charAt(r)))
+          if(isVowel(ch[i]))
+          {
+            c++;
+          }
+       }
+       int max=c;
+       for(int i=k;i<n;i++)
+       {
+        if(isVowel(ch[i]))
         {
             c++;
         }
-        //mp.put(ch[r],mp.getOrDefault(ch[r],0)+1);
-        if(r-l+1==k)
+        if(isVowel(ch[i-k]))
         {
-            //mp.put(s.charAt(l),mp.getOrDefault(s.charAt(),0)+1);
-            max=Math.max(max,c);
-            if(isVowel(s.charAt(l)))
-            {
-                c--;
-            }
-                l++;
-            
-
+            c--;
         }
-        
-       } 
+        max=Math.max(max,c);
+       }
        return max;
     }
 }
