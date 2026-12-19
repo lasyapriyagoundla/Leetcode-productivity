@@ -1,6 +1,10 @@
 class Solution {
     public double findMaxAverage(int[] nums, int k) {
         int n=nums.length;
+        if(k<=0 || k>n)
+        {
+            return 0;
+        }
         int l=0,r=0;
         long s=0,max=Long.MIN_VALUE;
         
