@@ -1,6 +1,11 @@
 class Solution {
     public long maximumSubarraySum(int[] nums, int k) {
      long s=0;
+     int n=nums.length;
+     if(nums==null || k<=0 || k>nums.length)
+     {
+       return 0;
+     }
      long max=0;
      //HashMap<Integer,Integer> mp=new HashMap<>();
      int l=0;
