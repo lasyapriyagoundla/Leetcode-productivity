@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0424-longest-repeating-character-replacement) |
 | [0647-palindromic-substrings](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0680-valid-palindrome-ii) |
+| [1092-shortest-common-supersequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1143-longest-common-subsequence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [3794-reverse-string-prefix](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/3794-reverse-string-prefix) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0063-unique-paths-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0647-palindromic-substrings](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0647-palindromic-substrings) |
+| [1092-shortest-common-supersequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1143-longest-common-subsequence) |
 ## Combinatorics
 |  |
@@ -366,5 +368,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Longest Common Subsequence
 |  |
 | ------- |
+| [1092-shortest-common-supersequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
