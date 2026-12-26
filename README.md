@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0345-reverse-vowels-of-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0424-longest-repeating-character-replacement) |
+| [0516-longest-palindromic-subsequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0516-longest-palindromic-subsequence) |
 | [0647-palindromic-substrings](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0680-valid-palindrome-ii) |
 | [1092-shortest-common-supersequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1092-shortest-common-supersequence) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0063-unique-paths-ii) |
 | [0072-edit-distance](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0072-edit-distance) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0516-longest-palindromic-subsequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0516-longest-palindromic-subsequence) |
 | [0647-palindromic-substrings](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0647-palindromic-substrings) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1092-shortest-common-supersequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1092-shortest-common-supersequence) |
