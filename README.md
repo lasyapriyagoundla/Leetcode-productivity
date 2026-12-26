@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0680-valid-palindrome-ii) |
 | [1092-shortest-common-supersequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1143-longest-common-subsequence) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [3794-reverse-string-prefix](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/3794-reverse-string-prefix) |
 | [3798-largest-even-number](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/3798-largest-even-number) |
@@ -234,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0718-maximum-length-of-repeated-subarray](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1092-shortest-common-supersequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1143-longest-common-subsequence) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 ## Combinatorics
 |  |
 | ------- |
