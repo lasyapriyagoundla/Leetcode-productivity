@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0713-subarray-product-less-than-k) |
+| [0718-maximum-length-of-repeated-subarray](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0977-squares-of-a-sorted-array](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0977-squares-of-a-sorted-array) |
 | [0992-subarrays-with-k-different-integers](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1004-max-consecutive-ones-iii) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0633-sum-of-square-numbers](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0713-subarray-product-less-than-k) |
+| [0718-maximum-length-of-repeated-subarray](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1004-max-consecutive-ones-iii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1004-max-consecutive-ones-iii) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0072-edit-distance) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0647-palindromic-substrings](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0647-palindromic-substrings) |
+| [0718-maximum-length-of-repeated-subarray](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1092-shortest-common-supersequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1143-longest-common-subsequence) |
 ## Combinatorics
@@ -289,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0424-longest-repeating-character-replacement) |
 | [0643-maximum-average-subarray-i](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0713-subarray-product-less-than-k) |
+| [0718-maximum-length-of-repeated-subarray](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0992-subarrays-with-k-different-integers](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1248-count-number-of-nice-subarrays) |
@@ -372,4 +376,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1092-shortest-common-supersequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1143-longest-common-subsequence) |
+## Rolling Hash
+|  |
+| ------- |
+| [0718-maximum-length-of-repeated-subarray](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0718-maximum-length-of-repeated-subarray) |
+## Hash Function
+|  |
+| ------- |
+| [0718-maximum-length-of-repeated-subarray](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0718-maximum-length-of-repeated-subarray) |
 <!---LeetCode Topics End-->
