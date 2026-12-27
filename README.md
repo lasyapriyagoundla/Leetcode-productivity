@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0283-move-zeroes) |
+| [0295-find-median-from-data-stream](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0345-reverse-vowels-of-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0169-majority-element) |
+| [0295-find-median-from-data-stream](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0455-assign-cookies) |
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0023-merge-k-sorted-lists) |
+| [0295-find-median-from-data-stream](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0347-top-k-frequent-elements) |
 | [1046-last-stone-weight](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1046-last-stone-weight) |
 ## Bucket Sort
@@ -308,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0225-implement-stack-using-queues) |
+| [0295-find-median-from-data-stream](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0295-find-median-from-data-stream) |
 ## Queue
 |  |
 | ------- |
@@ -388,4 +392,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0718-maximum-length-of-repeated-subarray) |
+## Data Stream
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0295-find-median-from-data-stream) |
 <!---LeetCode Topics End-->
