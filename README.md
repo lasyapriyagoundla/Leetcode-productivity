@@ -414,4 +414,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0207-course-schedule) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
