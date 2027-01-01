@@ -405,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0210-course-schedule-ii) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 ## Topological Sort
 |  |
 | ------- |
@@ -414,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0207-course-schedule) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 ## Database
 |  |
 | ------- |
