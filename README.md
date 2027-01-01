@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2104-sum-of-subarray-ranges](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2104-sum-of-subarray-ranges) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2799-count-complete-subarrays-in-an-array) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0560-subarray-sum-equals-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1248-count-number-of-nice-subarrays) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2799-count-complete-subarrays-in-an-array) |
 ## Simulation
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [3794-reverse-string-prefix](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/3794-reverse-string-prefix) |
 | [3798-largest-even-number](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/3798-largest-even-number) |
 ## Sorting
@@ -406,16 +409,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0210-course-schedule-ii) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Topological Sort
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0210-course-schedule-ii) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0207-course-schedule) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Database
 |  |
 | ------- |
