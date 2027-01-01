@@ -6,9 +6,8 @@ class Solution {
          int vi[]=new int[n];
          for(List<Integer> e:edges)
          {
-            int u=e.get(0);
-            int v=e.get(1);
-            vi[v]++;
+            
+            vi[e.get(1)]++;
          }
          for(int i=0;i<n;i++)
          {
