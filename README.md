@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0063-unique-paths-ii) |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0063-unique-paths-ii) |
 | [0072-edit-distance](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0072-edit-distance) |
@@ -249,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0023-merge-k-sorted-lists) |
+| [0053-maximum-subarray](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/lasyapriyagoundla/Leetcode-productivity/tree/master/0347-top-k-frequent-elements) |
